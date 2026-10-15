@@ -7,6 +7,7 @@ path = [
     "doc/**",
     "src/**",
     ".editorconfig",
+    ".zigversion",
     ".envrc",
     "build.zig",
     "build.zig.zon",
